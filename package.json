@@ -1,0 +1,22 @@
+{
+  "name": "space-exploration-engine",
+  "version": "1.0.0",
+  "description": "Browser-based procedural WebGL space exploration engine with Three.js.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "lucide": "^1.14.0",
+    "three": "^0.184.0",
+    "vite": "^8.0.11"
+  },
+  "devDependencies": {
+    "pngjs": "^7.0.0"
+  }
+}
